@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre — KickStream</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0d0d0d; --surface: #161616; --card: #1e1e1e;
+      --border: #2a2a2a; --green: #00e676; --green-dim: #00c85a;
+      --text: #f0f0f0; --muted: #888; --radius: 10px;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(13,13,13,.92); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 32px; height: 60px;
+    }
+    .logo { font-size: 1.4rem; font-weight: 900; letter-spacing: -0.5px; }
+    .logo span { color: var(--green); }
+    nav ul { list-style: none; display: flex; gap: 28px; }
+    nav ul a { color: var(--muted); text-decoration: none; font-size: .9rem; font-weight: 500; transition: color .2s; }
+    nav ul a:hover, nav ul a.active { color: var(--text); }
+
+    .hero-sobre {
+      padding: 64px 32px 48px;
+      background: linear-gradient(180deg, #0d1a12 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      max-width: 800px; margin: 0 auto;
+    }
+    .eyebrow { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--green); margin-bottom: 16px; }
+    .hero-sobre h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; line-height: 1.1; }
+    .hero-sobre h1 em { font-style: normal; color: var(--green); }
+    .hero-sobre p { margin-top: 16px; color: var(--muted); line-height: 1.7; font-size: 1rem; }
+
+    .content { max-width: 800px; margin: 0 auto; padding: 48px 32px 80px; }
+
+    .section { margin-bottom: 48px; }
+    .section h2 {
+      font-size: 1rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1px; color: var(--green); margin-bottom: 16px;
+      padding-bottom: 8px; border-bottom: 1px solid var(--border);
+    }
+    .section p { color: #ccc; line-height: 1.75; font-size: .95rem; margin-bottom: 12px; }
+
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px; margin-top: 32px;
+    }
+    .stat-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px;
+      text-align: center;
+    }
+    .stat-num { font-size: 2rem; font-weight: 900; color: var(--green); }
+    .stat-label { font-size: .78rem; color: var(--muted); margin-top: 4px; }
+
+    .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 8px; }
+    .team-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px;
+    }
+    .team-card .role { font-size: .75rem; color: var(--green); font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+    .team-card .name { font-size: 1rem; font-weight: 700; margin-top: 4px; }
+    .team-card .bio  { font-size: .82rem; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+
+    .tech-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+    .tech-tag {
+      background: rgba(0,230,118,.08); border: 1px solid rgba(0,230,118,.2);
+      color: var(--green); border-radius: 6px; padding: 6px 14px;
+      font-size: .8rem; font-weight: 600;
+    }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 24px 32px;
+      color: var(--muted); font-size: .8rem;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--green); }
+
+    @media (max-width: 600px) {
+      nav { padding: 0 16px; }
+      nav ul { gap: 16px; }
+      .hero-sobre, .content { padding-left: 16px; padding-right: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Kick<span>Stream</span></div>
+  <ul>
+    <li><a href="index.html">Catálogo</a></li>
+    <li><a href="sobre.html" class="active">Sobre</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+<div class="hero-sobre">
+  <div class="eyebrow">Nossa história</div>
+  <h1>O futebol que você ama,<br><em>finalmente acessível.</em></h1>
+  <p>
+    Milhares de partidas acontecem todo ano nos campeonatos regionais, estaduais e ligas
+    amadoras do Brasil — e a maioria nunca chega a uma tela. A KickStream nasceu para
+    mudar isso.
+  </p>
+</div>
+
+<div class="content">
+
+  <div class="section">
+    <h2>O que é a KickStream</h2>
+    <p>
+      A KickStream é uma plataforma de streaming especializada em futebol brasileiro,
+      com foco nos jogos que as grandes emissoras ignoram: clássicos estaduais, derbis
+      regionais, eliminatórias e disputas de copa que movimentam torcidas de norte a sul
+      do país.
+    </p>
+    <p>
+      Nossa missão é simples: nenhum torcedor deve ficar sem assistir ao jogo do seu time
+      por falta de transmissão. Com a KickStream, você acessa partidas ao vivo e um
+      catálogo sob demanda direto do celular, tablet ou computador.
+    </p>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-num">12+</div>
+      <div class="stat-label">Jogos no catálogo</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">8</div>
+      <div class="stat-label">Campeonatos cobertos</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Disponível na nuvem</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">24/7</div>
+      <div class="stat-label">Uptime garantido</div>
+    </div>
+  </div>
+
+  <div class="section" style="margin-top:48px">
+    <h2>Nossa infraestrutura</h2>
+    <p>
+      A KickStream é construída sobre Amazon Web Services, seguindo as melhores práticas
+      de arquitetura em nuvem. Nossa infraestrutura garante escalabilidade automática nos
+      dias de jogo, alta disponibilidade e segurança de ponta a ponta.
+    </p>
+    <p>
+      Utilizamos Auto Scaling para suportar picos de audiência, Application Load Balancer
+      para distribuição de tráfego, e DynamoDB como banco de dados gerenciado — tudo
+      dentro de uma VPC privada com regras de segurança rigorosas.
+    </p>
+    <div class="tech-list">
+      <span class="tech-tag">Amazon EC2</span>
+      <span class="tech-tag">Application Load Balancer</span>
+      <span class="tech-tag">Auto Scaling</span>
+      <span class="tech-tag">Amazon DynamoDB</span>
+      <span class="tech-tag">Amazon VPC</span>
+      <span class="tech-tag">IAM</span>
+      <span class="tech-tag">Nginx</span>
+      <span class="tech-tag">AWS SDK v3</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Nossa equipe</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="role">Cloud Engineering</div>
+        <div class="name">Larson</div>
+        <div class="bio">Responsável por toda a infraestrutura AWS — VPC, EC2, ALB, ASG e DynamoDB.</div>
+      </div>
+      <div class="team-card">
+        <div class="role">Produto & Conteúdo</div>
+        <div class="name">Time KickStream</div>
+        <div class="bio">Curadoria dos jogos, parcerias com federações e experiência do usuário.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <span>© 2025 KickStream · Todos os direitos reservados</span>
+  <span>
+    <a href="index.html">Catálogo</a> ·
+    <a href="contato.html">Contato</a>
+  </span>
+</footer>
+
+</body>
+</html>
